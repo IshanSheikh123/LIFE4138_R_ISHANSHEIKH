@@ -17,5 +17,6 @@ R_Coursework_Questions.ipynb - my completed notebook
 LIFE4138_R_script.R - the Q11 script I debugged and commented (uses insect_growth.csv)
 PlotGrowthTranslation.r - my R version of plot_growth.py (uses growth_data.csv)
 
-The other CSVs and growth_plot.png are outputs from these two scripts.
+growth_plot.png is the output of PlotGrowthTranslation.r.
+The growth_summary, percentage_growth and insect_growth_long CSVs are outputs of LIFE4138_R_script.R.
 My Python translation of the insect script is in my Python repo.
