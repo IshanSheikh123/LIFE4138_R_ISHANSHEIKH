@@ -1,14 +1,14 @@
-# LIFE4138 PYTHON SECTION OF COURSEWORK BY ISHAN SHEIKH
- scripts.py = pumpkins challenge script
+# LIFE4138 R SECTION OF COURSEWORK BY ISHAN SHEIKH
+ script.R = gene expression challenge script
  
- requirements.txt = python packages needed
+ requirements.txt = R packages needed
  
- output.docx = pumpkins report
+ output.docx = gene expression report
  
- Python_Coursework_Questions.ipynb = notebook questions for python section
+ R_Coursework_Questions.ipynb = notebook questions for R section
  
- plot_growth.py = debugged script
+ LIFE4138_R_script.R = debugged script
  
- InsectGrowthTranslation.py = Translated version of the R insect growth into python
+ PlotGrowthTranslation.r = Translated version of the python plot growth into R
 
-The remaining files are created by running the scripts I listed above.
+The remaining files are created by running the scripts I listed above or just input data needed for files to run.
